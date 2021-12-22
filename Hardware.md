@@ -8,7 +8,7 @@ The following list contains the hardware we bought for our video recording room.
 * [Neewer 18 Zoll weißes LED Ringlicht mit Lichtstativ Set dimmbar 50W 32000-5600K](https://www.amazon.de/gp/product/B07D8W3HVF/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1) (74.69 EUR)
 * Green Screen Set with lights "[MVPower Profi Fotostudio Set](https://www.otto.de/p/mvpower-fotohintergrund-profi-fotostudio-set-inkl-2-x-3m-hintergrundsystem-mit-1-6-x-2m-reiner-baumwolle-greenscreen-hintergrund-5500k-regenschirme-softbox-fuer-fotostudio-produktfotografie-und-videoaufnahme-S0Z2L03Q/#variationId=S0Z2L03QPFWO)". (95.99 EUR); Please note that we bought the original hardware on Amazon, which does not sell it anymore.
 * [Trust Gaming GXT 252 Emita Plus Studio USB Mikrofon mit Arm und Popfilter](https://www.amazon.de/gp/product/B079GC95S4/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) (114.14 EUR)
-* USB switch
-* Capture Card
+* USB hub
+* [iPad Pro](https://www.apple.com/de/shop/buy-ipad/ipad-pro) + [Apple Pencil](https://www.apple.com/de/shop/product/MU8F2ZM/A/apple-pencil-2-generation). Please note: we used the tablet and pen for our virtual whiteboard in our lecture exercise sessions and for annotating the slides for the recordings. Any tablet with decent pen support will do the job. We include the tablet in OBS as camera input. Further details can be found in our OBS section.  
 
-Additionally, we used an iMac as a device for our recordings because we already had one in the room. Any other PC or notebook strong enough to run [Open Broadcast System](https://obsproject.com/) (OBS) and connect to the video camera and the second screen will be suitable.
+Additionally, we used an iMac as a device for our recordings because we already had one in the room. Any other PC or notebook strong enough to run [Open Broadcast System](https://obsproject.com/) (OBS) and connect to the video camera and the second screen will be suitable. For the sake of clarity, the cables necessary are omitted.

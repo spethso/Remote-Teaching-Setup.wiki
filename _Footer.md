@@ -1,0 +1,1 @@
+In the following [page](https://github.com/spethso/Remote-Teaching-Setup/wiki/Hardware-and-Video-Room), we give an overview of the used hardware and video room setup.
